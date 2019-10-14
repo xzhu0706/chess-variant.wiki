@@ -20,11 +20,12 @@ Bryan has heard of this web site that allows users to customize the format of th
 
 ## Michael Pratt (by Xiaohong Zhu)
 ![the Michael persona](https://i.imgur.com/GUR3hKL.jpg)
-Name: Michael Pratt
-Age: 15
-Occupation: High School Student
-Household income: $150k per year
-Location: Staten Island, NY
+
+Name: Michael Pratt  
+Age: 15  
+Occupation: High School Student  
+Household income: $150k per year  
+Location: Staten Island, NY  
 
 Michael is a 15 year-old high school student who lives with his parents and two siblings. He loves playing chess and is a member of the Chess club at his school. He plays chess with the club members after school three days a week. Sometimes he would explore and create different chess variants with the club members and had fun playing the variants. He had many ideas of creating variants, so he had to write them down all. He also goes to lichess.org to play chess with others or watch others to play in his free time. But he cannot find a website that allows him to customize his own variant and play with it.
 
