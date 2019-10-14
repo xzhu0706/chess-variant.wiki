@@ -1,5 +1,3 @@
-User stories
-
 1. As an <admin> I want to <be able to ban users> so that our <website has fewer malicious users>.
 1. As an <admin> I want to <silence users> in our chat functionality so that <the amount of spam and offensive remarks is reduced>.
 1. As an <admin> I want to <manage complaints> so that <we can see feedback from users and improve our site>users can <report bugs or problems>
@@ -20,5 +18,16 @@ User stories
 1. As a <power-user> I want to <view variant leaderboards> so that I can <compete> against other users
 1. As a <power-user> I want to <tweak variant rules> so that I can <customize games to my liking>. 
 1. As a <user> I want to <play variants derived from base chess> because they are familiar. 
+1. 
+1. 
+1. 
+1. 
+1. 
+1. 
+1. 
+1. 
+1. 
+1. 
+1. 
 1. 
 1. 
