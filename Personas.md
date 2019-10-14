@@ -15,4 +15,4 @@ Some of his needs include:
 + the ability to construct theoretical games (e.g. puzzles) and organize them into collections
 + the ability to add documentation to each 'collection' of games, so that something resembling a dynamic online lesson (on something like the client's opening repertoire, games with mistakes in them, etc) could be created on the fly and saved under his account 
 
-Bryan has heard of this web site that allows users to customize the format of the game and to store each customization on the website.
+Bryan has heard of this web site that allows users to customize the format of the game and to store each customization on the website...
