@@ -34,7 +34,7 @@ Some of his needs include:
 + Want to know what others think about the variants he created
 + Want to find a website where he can easily customize the chess board, pieces and rules, and play with others on it
 
-# Jayson Carter (by Cody Chen)
+## Jayson Carter (by Cody Chen)
 
 <img align="left" src="https://user-images.githubusercontent.com/45343196/66707039-cd378580-ed08-11e9-97d3-40d9531a4563.png"> <br>
 
@@ -44,13 +44,13 @@ Some of his needs include:
 ### Location: Seattle 
 <br>
 
-# Bio:
+## Bio:
 Jayson is a 26 year old male living in Seattle. He is an office worker at an organization where he sells paper to customers. Jayson is a casual gamer and likes to relax and decompress by playing games on his free time. Sometimes during work, Jayson wants to take a break and play some quick games. However, he is not allowed to download any games on his company computer. His only option is to play browser games that don't require him to download any software. 
 
-# Goals:
+## Goals:
 * Wants a game that does not need to be downloaded (browser game)
 * Prefers games that are not time consuming
 
-# Frustrations:
+## Frustrations:
 * Slow internet
 * Boredom
