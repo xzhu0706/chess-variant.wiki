@@ -13,6 +13,6 @@ He starts his teaching by conducting a personal assessment of the client's chess
 Some of his needs include:  
 + the ability to customize the board so that a game can be started from any position that he previously specified whenever he wants 
 + the ability to construct theoretical games (e.g. puzzles) and organize them into collections
-+ the ability to add documentation to each 'collection' of games, so that something resembling an online lesson (or something like the client's opening repertoire, client games with mistakes in them, etc) could be created on the fly
++ the ability to add documentation to each 'collection' of games, so that something resembling a dynamic online lesson (on something like the client's opening repertoire, games with mistakes in them, etc) could be created on the fly
 
 Bryan has heard of this web site that allows users to customize the format of the game and to store each customization on the website.
