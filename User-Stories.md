@@ -1,5 +1,5 @@
 As a \<role\> I want to \<task enabled by feature\> so that \<value to user with role\>.
-+ I don't think we should bother with low-priority user stories (for example, being able to silence users is not necessary when you can just ban them, creating an account shouldn't be mentioned in the task field, being able to play with friends shouldn't be in the value field, etc) - Seyson
+Note: I don't think we should bother with low-priority user stories (for example, being able to silence users is not necessary when you can just ban them, creating an account shouldn't be mentioned in the task field, being able to play with friends shouldn't be in the value field, etc) - Seyson
 
 1. As an \<admin\> I want to \<be able to ban users\> so that I can \<remove malicious users from the website\>.  
 ~~As an \<admin\> I want to \<be able to silence users\> so that I can reduce the amount of spam on the website.~~ (low priority)  
