@@ -51,17 +51,17 @@ variants I've played the most\>.
 
 1. As a \<user\> I want to \<see each move that has been made\> so that \<I review my moves as I am playing\>. - Cody
 
-1. As a \<user\> I want to \<create a profile\> so that \<other users can see the variants that I play or enjoy\>. - Cody
+1. As a \<user\> I want to \<create a profile\> so \<other users can see the variants that I play or enjoy playing\>. - Cody
 
 1. As an \<admin\> I want to \<update the website\> so that \<I can fix bugs or other issues\>. - Cody
 
 1. As a \<user\> I want to \<report any problems or bugs\> so that \<they get resolved\>. - Cody
  
-1. As a \<\> I want to \<\> so that \<\>.
+1. As a \<user\> I want to \<request a rematch\> so \<I can play against the same opponent again\>. - Cody
 
-1. As a \<\> I want to \<\> so that \<\>.
+1. As a \<user\> I want to \<edit my profile\> so \<I can update information about myself\>. - Cody
 
-1. As a \<\> I want to \<\> so that \<\>.
+1. As a \<user\> I want to \<\> so \<\>.
 
 1. As a \<\> I want to \<\> so that \<\>.
 
