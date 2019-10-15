@@ -37,7 +37,7 @@ variants I've played the most\>.
 
 1. As a \<user\> I want to \<view variant leaderboards\> so that \<I can see who the best players of each variant are\>.
 
-1. As a \<user\> I want to
+1. As a \<user\> I want to \<rate a variant\> so that \<I can give my feedback to the creator\>. - Cody
 
 1. As a \<power user\> I want to \<create my own chess variant\> so that \<I can play the game differently\>.
 
@@ -49,14 +49,14 @@ variants I've played the most\>.
 
 1. As a \<user\> I want to play variants derived from base chess because they are familiar.  
 
-1. As a \<\> I want to \<\> so that \<\>.
+1. As a \<user\> I want to \<see each move that has been made\> so that \<I review my moves as I am playing\>. - Cody
 
-1. As a \<\> I want to \<\> so that \<\>.
+1. As a \<user\> I want to \<create a profile\> so that \<other users can see the variants that I play or enjoy\>. - Cody
 
-1. As a \<\> I want to \<\> so that \<\>.
+1. As an \<admin\> I want to \<update the website\> so that \<I can fix bugs or other issues\>. - Cody
 
-1. As a \<\> I want to \<\> so that \<\>.
-
+1. As a \<user\> I want to \<report any problems or bugs\> so that \<they get resolved\>. - Cody
+ 
 1. As a \<\> I want to \<\> so that \<\>.
 
 1. As a \<\> I want to \<\> so that \<\>.
