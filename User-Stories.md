@@ -30,7 +30,7 @@ Note: I don't think we should bother to talk about some of the lower priority or
 1. As a \<user\> I want to \<preview moves while playing\> so that \<I can figure out what pieces do\>.  
 
 1. As a \<user\> I want to \<view user-created variants\> so that \<I can find variants created by other 
-players\>.  
+players\>. - Xiaohong
 
 1. As a \<user\> I want to \<see a list of my favorite variants on my page\> so that \<I know the 
 variants I've played the most\>.
@@ -61,7 +61,7 @@ variants I've played the most\>.
 
 1. As a \<user\> I want to \<edit my profile\> so \<I can update information about myself\>. - Cody
 
-1. As a \<user\> I want to \<\> so \<\>.
+1. As a \<user\> I want to \<see a list of the most popular variants on the site\> so \<I can find some popular variants to play\>. - Xiaohong
 
 1. As a \<\> I want to \<\> so that \<\>.
 
