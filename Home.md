@@ -5,5 +5,5 @@
 * Product Owner: Daniel Vignoles
 * Developers: Cody Chen, Seyson Chen, Daouda Gueye
 
-# [Status Meetings](https://docs.google.com/spreadsheets/d/1S65KOWYV5iqsTlOatNmXZWQ7MrhqqQRnVEz1p2ONz38/edit?usp=sharing)
+## [Status Meetings](https://docs.google.com/spreadsheets/d/1S65KOWYV5iqsTlOatNmXZWQ7MrhqqQRnVEz1p2ONz38/edit?usp=sharing)
 * Every **Thursdays** at **6:00pm**
