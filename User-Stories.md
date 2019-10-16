@@ -70,11 +70,11 @@ players. - Xiaohong
 
 1. As a power user I want to host variant specific tournaments so that I can popularize my variant creations. - Daniel
 
-1. As a user I want to view my "variant chess rating" so that I can judge my skill across variants.
+1. As a user I want to view my "variant chess rating" so that I can judge my skill across variants. - Daniel
 
-1. As a user I want to find opponents of similar "variant chess rating" so that I can play competitive matches.
+1. As a user I want to find opponents of similar "variant chess rating" so that I can play competitive matches. - Daniel
 
-1. As a user I want to chat in a homepage chatroom so that I can engage with the community and find opponents.
+1. As a user I want to chat in a homepage chatroom so that I can engage with the community and find opponents. - Daniel
 
 1. As a  I want to  so that .
 
