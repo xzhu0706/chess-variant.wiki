@@ -17,20 +17,20 @@ Note: I don't think we should bother to talk about some of the lower priority or
 
 1. As a user I want to browse explanations of variants so that I can understand a variant before I play it. - Seyson  
 
-1. As a user I want to chat in chess games so that I can communicate with an opponent.  
+1. As a user I want to chat in chess games so that I can communicate with an opponent. - Daniel
 
-1. As a user I want to message other users so that I can communicate with users outside of games.  
+1. As a user I want to message other users so that I can communicate with users outside of games. - Daniel
 
-1. As a user I want to add users to my friend list so that I can easily message them when I want.   
+1. As a user I want to add users to my friend list so that I can easily message them when I want. - Daniel
 
-1. As a user I want to preview moves in chess games so that I can learn what pieces do while playing.  
+1. As a user I want to preview moves in chess games so that I can learn what pieces do while playing. - Daniel
 
 1. As a user I want to view user-created variants so that I can find variants created by other 
 players. - Xiaohong
 
-1. As a user I want to see a list of favorite variants on my page so that I can judge the variants I've played most.
+1. As a user I want to see a list of favorite variants on my page so that I can judge the variants I've played most. - Daniel
 
-1. As a user I want to view variant leaderboards so that I can remember the best players of each variant.
+1. As a user I want to view variant leaderboards so that I can remember the best players of each variant. - Daniel
 
 1. As a user I want to rate a variant so that I can give my feedback to the creator. - Cody
 
@@ -50,7 +50,7 @@ players. - Xiaohong
 
 1. As a power user I want to be able to select rules from an existing variant while customizing variants so that I can easily create a new variant from one or more base variants. - Seyson
 
-1. As a user I want to play variants derived from base chess because they are familiar.  
+1. As a user I want to play variants derived from base chess because they are familiar. - Daniel
 
 1. As a user I want to see each move that has been made so that I review my moves as I am playing. - Cody
 
