@@ -66,9 +66,9 @@ players. - Xiaohong
 
 1. As a user I want to see a list of the most popular variants on the site so I can find some popular variants to play. - Xiaohong
 
-1. As a  I want to  so that .
+1. As a user I want to enter variant specific tournaments so that I compete with the community. - Daniel
 
-1. As a  I want to  so that .
+1. As a power user I want to host variant specific tournaments so that popularize my variant creations.
 
 1. As a  I want to  so that .
 
