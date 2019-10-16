@@ -54,3 +54,23 @@ Jayson is a 26 year old male living in Seattle. He is an office worker at an org
 ## Frustrations:
 * Slow internet
 * Boredom
+
+## Chess Competitor / Enthusiasts Persona
+
+### Picture
+
+### Name: Torvald 
+### Occupation: Unemployed
+### Income: $50,000 (passive)
+### Location: Somewhere in Suburbia
+
+### Story
+
+Torvald is a homebody who spends most of his days at his computer. He derives enjoyment from being part of various online communities. He lives more online than offline. He spends time engaging in various chatrooms and competing on gaming leader boards. Torvald is no casual, when he does something he does it all the way! Torvald doesn't have much interest in base chess, but he is attracted to the level playing field that wacky variants of chess provide. 
+
+### Needs
+* Leaderboards
+* Chatrooms & Forums to engage with the community
+* Unusual variants he can excel in
+* A profile page to show off how his dedication
+* Competitions he can win!
