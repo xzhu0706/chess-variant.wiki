@@ -55,9 +55,9 @@ Jayson is a 26 year old male living in Seattle. He is an office worker at an org
 * Slow internet
 * Boredom
 
-## Chess Competitor / Enthusiasts Persona
+## Online Competitive Gamer / Community Participant
 
-### Picture
+![Torvald](https://i.imgur.com/Y6btvax.jpg)
 
 ### Name: Torvald 
 ### Occupation: Unemployed
