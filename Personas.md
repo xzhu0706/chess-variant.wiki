@@ -74,3 +74,25 @@ Torvald is a homebody who spends most of his days at his computer. He derives en
 * Unusual variants he can excel in
 * A profile page to show off how his dedication
 * Competitions he can win!
+
+
+### Max (by Daouda Gueye)
+
+![Max](https://i.imgur.com/PeGrdiE.jpg?2)
+### Name: Max  
+### Occupation: College student
+### Income: $20K/year  
+### Location: Lives in NYC
+
+### Story: 
+Max is a sophomore college student. He has been playing chess since the age of 12, and
+simply loves everything about the game. He is the best player among his friends but due to his aspirations to be among the elites in the world, He must compete online because that is the only way he can truly test his limits.
+
+Max is frustrated with the constant interruptions that’s prevalent in most chess websites. He complains that these sites are full of annoying advertisements and lack the bandwidth to support their ad schemes and huge number of users. As a result, he attributes a third of his losses to poor site management.
+
+### Some of his needs include:  
++ A site that prioritizes the user's experience over any sort of monetization.
++ A site that offers variants of the game He is interested in. 
++ A site that would allow him to create his own variants. 
+
+
