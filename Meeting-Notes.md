@@ -44,6 +44,10 @@ Absent:
 
  #### Daouda
 * Chess.sj & chessboardjs
+    - To what degree can we leverage these APIs?
+    - How will they work / be useful in the context of chess **variants**
+    - How do these implementations work at a high level?
+    - Pros & Cons to using these libraries as project's base
 
 #### Daniel
 * MVP (Will organize user issues & create issues)
