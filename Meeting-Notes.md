@@ -20,16 +20,47 @@ Absent:
 ## October 17
 
 ### Attendees
+* Xiaohong
+* Daniel
+* Cody
+* Seyson
+* Daouda
 
 ### Agenda
-* More user stories (10 min everyone)
-* Conversion of user stories -> issues (3/4 each)
-* Wire Frames
+* More user stories (10 min everyone) - Daoda 
+* Conversion of user stories -> issues (3/4 each) - Daniel
+* Wire Frames - Cody 
 * MVP? 
 * Tests? Selenium 
-* Boilerplate React setup
+* Boilerplate React setup - Seyson
 * Game State data structures
 * Database? NosQl
 * Brainstorm Chess variant "tweaks" to include
 
 ### Notes
+* Chess.sj & chessboardjs -> Doaoda 
+* MVP 
+- normal chess board
+- normal pieces
+- edit # starting positions 
+- edit # pieces
+- edit # move defintions
+- lobby (2 people)
+- update game state
+- User accounts
+- variant storage
+
+* Tech Stack - xiaohong
+- express? 
+- database?
+- appsync
+
+
+* Chess App
+- Seyson will dissect 
+
+* How do games synchronize? 
+- web sockets
+- socket.io 
+
+
