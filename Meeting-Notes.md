@@ -27,40 +27,44 @@ Absent:
 * Daouda
 
 ### Agenda
-* More user stories (10 min everyone) - Daoda 
-* Conversion of user stories -> issues (3/4 each) - Daniel
-* Wire Frames - Cody 
+* More user stories (10 min everyone)
+* Conversion of user stories -> issues (3/4 each)
+* Wire Frames
 * MVP? 
 * Tests? Selenium 
-* Boilerplate React setup - Seyson
+* Boilerplate React setup
 * Game State data structures
 * Database? NosQl
 * Brainstorm Chess variant "tweaks" to include
 
-### Notes
-* Chess.sj & chessboardjs -> Doaoda 
-* MVP 
-- normal chess board
-- normal pieces
-- edit # starting positions 
-- edit # pieces
-- edit # move defintions
-- lobby (2 people)
-- update game state
-- User accounts
-- variant storage
+### Assignments
 
-* Tech Stack - xiaohong
-- express? 
-- database?
-- appsync
+ #### Daouda
+* Chess.sj & chessboardjs
 
+#### Daniel
+* MVP (Will organize user issues & create issues)
+    - normal chess board
+    - normal pieces
+    - edit # starting positions 
+    - edit # pieces
+    - edit # move defintions
+    - lobby (2 people)
+    - update game state
+    - User accounts
+    - variant storage
 
-* Chess App
-- Seyson will dissect 
+#### Xiaohong
+* Tech Stack
+    - What database would be best?
+    - AWS?
+    - Express?
 
-* How do games synchronize? 
-- web sockets
-- socket.io 
+#### Seyson
+* Chess App dissection
+* Hello World React App
 
-
+#### Cody
+* MVP Wireframes
+* Investigate Game synchronization
+    - web sockets, socket.io
