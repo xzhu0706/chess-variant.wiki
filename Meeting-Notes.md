@@ -16,3 +16,18 @@ Absent:
 * Brainstormed javelin board
 * Sketched wire frame first drafts
 * Brainstormed User Stories
+
+## October 17
+
+### Attendees
+
+### Agenda
+* More user stories (10 min everyone)
+* Conversion of user stories -> issues (3/4 each)
+* Wire Frames
+* MVP? 
+* Boilerplate React setup
+* Game State data structures
+* Brainstorm Chess variant "tweaks" to include
+
+### Notes
