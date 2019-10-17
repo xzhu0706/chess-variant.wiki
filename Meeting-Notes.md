@@ -39,6 +39,9 @@ Absent:
 
 ### Assignments
 
+#### All
+* Finish your user stories
+
  #### Daouda
 * Chess.sj & chessboardjs
 
