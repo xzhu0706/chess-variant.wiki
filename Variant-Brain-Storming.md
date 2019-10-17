@@ -1,6 +1,6 @@
-Put your variant game modes, rules, & tweaks here!
+# Variant ideas, resources, and projects
 
-Some Other chess variant projects to draw inspiration from:
+## Some Other chess variant projects to draw inspiration from:
 
 [Real Time Chess](https://github.com/PetterS/realtimechess)
 
