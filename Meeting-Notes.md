@@ -26,8 +26,10 @@ Absent:
 * Conversion of user stories -> issues (3/4 each)
 * Wire Frames
 * MVP? 
+* Tests? Selenium 
 * Boilerplate React setup
 * Game State data structures
+* Database? NosQl
 * Brainstorm Chess variant "tweaks" to include
 
 ### Notes
