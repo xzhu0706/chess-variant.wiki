@@ -68,7 +68,7 @@ Absent:
     - Express?
 
 #### Seyson
-* Chess App dissection
+* Figuring out how a simplistic chess game app could be created from scratch using ReactJS
 * Hello World React App
 
 #### Cody
