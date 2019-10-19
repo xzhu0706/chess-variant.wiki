@@ -76,23 +76,24 @@ players. - Xiaohong
 
 1. As a user I want to chat in a homepage chatroom so that I can engage with the community and find opponents. - Daniel
 
-1. As a  I want to  so that .
+1. As a user, I want to be able to invite other members of the site to a game of chess so that I can test my skills against the best of the best. - Daouda
 
-1. As a  I want to  so that .
+1. As a user, I want to be able to watch live chess matches so I can learn new strategies and techniques.  - Daouda
 
-1. As a  I want to  so that .
+1. As a user, I want to be able to play complete chess matches without any sort of interruptions (site freezing etc) so that my ranking can be a much fairer representation of my skills. - Daouda
 
-1. As a  I want to  so that .
+1. As a user, I want to be able to create my own custom tournaments so that I can tailor them to my preferences. - Daouda
 
-1. As a  I want to  so that .
+1. As a user, I want like a forum where people could discuss anything related to chess.
+As an administrator, I want to be able to detect users who employ abusive language and remove them from the site. - Daouda
 
-1. As a  I want to  so that .
+1. As a user, I would like to be able to pause the game if my opponent agrees and then continue at a later time. - Daouda
 
-1. As a  I want to  so that .
+1. As a user, I would like to be able to follow other members of the site so that I can be notified Whenever they play so that I can watch their games and learn from them. - Daouda
 
-1. As a  I want to  so that .
+1. As a user, I would like to be able to replay a complete game that I’ve played so that i can make a thorough analysis of it and learn from my mistakes. - Daouda
 
-1. As a  I want to  so that .
+1. As a user, I would like to be able to play against the cpu at different levels of difficulty so that I can improve my skills. - Daouda
 
 1. As a  I want to  so that .
 
