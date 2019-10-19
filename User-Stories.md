@@ -95,11 +95,11 @@ As an administrator, I want to be able to detect users who employ abusive langua
 
 1. As a user, I would like to be able to play against the cpu at different levels of difficulty so that I can improve my skills. - Daouda
 
-1. As a  I want to  so that .
+1. As a power user I want to create compound pieces from 2 to 3 regular pieces so that I can use newly defined pieces in my variant. - Xiaohong
 
-1. As a  I want to  so that .
+1. As an admin I want to see the complaints filed by users so that I can take appropriate actions to improve and maintain the site. - Xiaohong
 
-1. As a  I want to  so that .
+1. As a user I want to download the history of moves to my computer after the game ends so that I can analyze the game after. - Xiaohong
 
 1. As a  I want to  so that .
 
