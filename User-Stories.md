@@ -84,8 +84,9 @@ players. - Xiaohong
 
 1. As a user, I want to be able to create my own custom tournaments so that I can tailor them to my preferences. - Daouda
 
-1. As a user, I want like a forum where people could discuss anything related to chess.
-As an administrator, I want to be able to detect users who employ abusive language and remove them from the site. - Daouda
+1. As a user, I would like a forum where people could discuss anything related to chess.
+
+1. As an administrator, I would like to be able to detect users who employ abusive language and remove them from the site. - Daouda
 
 1. As a user, I would like to be able to pause the game if my opponent agrees and then continue at a later time. - Daouda
 
