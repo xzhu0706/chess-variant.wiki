@@ -1,12 +1,12 @@
-# Welcome to the chess-variant wiki!
+# Welcome to the Chess-Variant wiki!
 
 ### Our Members:
 * Scrum Master: Xiaohong Zhu
 * Product Owner: Daniel Vignoles
 * Developers: Cody Chen, Seyson Chen, Daouda Gueye
 
-## [Status Meetings](https://docs.google.com/spreadsheets/d/1S65KOWYV5iqsTlOatNmXZWQ7MrhqqQRnVEz1p2ONz38/edit?usp=sharing)
-* Every **Thursdays** at **6:00pm**
+## Status Meetings
+[Every Thursdays at 6:15 pm](https://docs.google.com/spreadsheets/d/1S65KOWYV5iqsTlOatNmXZWQ7MrhqqQRnVEz1p2ONz38/edit?usp=sharing)
 
 ## Presentations
 ### [Week 1](https://docs.google.com/presentation/d/1eol6dFf5XY98k307Bp7R5TuUcOwCZMIfqp0GSEIYN54/edit?usp=sharing)
