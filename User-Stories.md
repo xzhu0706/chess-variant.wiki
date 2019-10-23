@@ -11,8 +11,6 @@ Note: I don't think we should bother to talk about some of the lower priority or
 
 1. As a user I want to select the time limit when creating a game so that I'm able to limit how long I spend playing a game. - Seyson
 
-1. As a user I want to view a list of open games with metadata so that I can identify the current games. - Seyson
-
 1. As a user I want to filter the website's variants by meaningful categories so that I can easily identify similar variants. - Seyson
 
 1. As a user I want to browse explanations of variants so that I can understand a variant before I play it. - Seyson  
@@ -23,8 +21,6 @@ Note: I don't think we should bother to talk about some of the lower priority or
 
 1. As a user I want to add users to my friend list so that I can easily message them when I want. - Daniel
 
-1. As a user I want to preview moves in chess games so that I can learn what pieces do while playing. - Daniel
-
 1. As a user I want to view user-created variants so that I can find variants created by other 
 players. - Xiaohong
 
@@ -33,8 +29,6 @@ players. - Xiaohong
 1. As a user I want to view variant leaderboards so that I can remember the best players of each variant. - Daniel
 
 1. As a user I want to rate a variant so that I can give my feedback to the creator. - Cody
-
-1. As a power user I want to edit a chess variant so that I can capture and test variant ideas. - Seyson
 
 1. As a power user I want to publish a customized variant so that I can play my variant. - Seyson
 
@@ -102,24 +96,24 @@ players. - Xiaohong
 
 1. As a user I want to download the history of moves to my computer after the game ends so that I can analyze the game after. - Xiaohong
 
-1. As a  I want to  so that .
+## MVP User Stories
 
-1. As a  I want to  so that .
+1. As a user I want to create a lobby so that I can play the game.
 
-1. As a  I want to  so that .
+1. As a user I want to view a list of open games with metadata so that I can identify the current games. - Seyson
 
-1. As a  I want to  so that .
+1. As a user I want to see a visual representation of the game state so that I can make meaningful decisions.
 
-1. As a  I want to  so that .
+1. As a user I want to preview moves in chess games so that I can learn what pieces do while playing. - Daniel
 
-1. As a  I want to  so that .
+1. As a user I want to commit moves to the game state so that I can interact with the game.
 
-1. As a  I want to  so that .
+1. As a user I want to edit a chess variant so that I can capture and test variant ideas. - Seyson
 
-1. As a  I want to  so that .
+* As a user I want to edit piece starting positions.
 
-1. As a  I want to  so that .
+* As a user I want to edit the distribution and # of chess pieces.
 
-1. As a  I want to  so that .
+* As a user I want to edit the move distributions of particular piece types.
 
-1. As a  I want to  so that .
+7 . As a user I want to save my variant definition so that I can access it later.
