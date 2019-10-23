@@ -13,5 +13,6 @@ Game logic
 
 Board interface
 * The user interface can be implemented separately from the game logic (i.e., game rules). One thing to consider is whether we want to encode each position (for each variant) as a unique string so that a game position can be loaded just by inputting the string. This would potentially be complex for certain variants, as the usefulness of the typical FEN notation would break for weirder variants.
++ ChessboardJX is a library in pure JavaScript, whereas ChessboardJSX is a library using ReactJS.
 
 For game logic, we might consider implementing a very small chess variant that demonstrates the different aspects of designing a game. I am considering a game with a tiny board (4x4?) in which we have only rooks or bishops and when a piece moves from _A_ to _B_, all pieces in the path from _A_ to _B_ are removed. Per turn, a player would be able to "erase" one row/column/diagonal on the board. Something similar to standard chess but not the same—it tweaks one of the logic rules—and small enough to quickly implement.
