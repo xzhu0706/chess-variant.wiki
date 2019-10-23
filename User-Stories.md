@@ -96,6 +96,8 @@ players. - Xiaohong
 
 1. As a user I want to download the history of moves to my computer after the game ends so that I can analyze the game after. - Xiaohong
 
+1 . As a user I want to save my variant definition so that I can access it later.
+
 ## MVP User Stories
 
 1. As a user I want to create a lobby so that I can play the game.
@@ -104,9 +106,7 @@ players. - Xiaohong
 
 1. As a user I want to see a visual representation of the game state so that I can make meaningful decisions.
 
-1. As a user I want to preview moves in chess games so that I can learn what pieces do while playing. - Daniel
-
-1. As a user I want to commit moves to the game state so that I can interact with the game.
+1. As a user I want to commit moves to the game state so that I can interact with the game. - Daniel
 
 1. As a user I want to edit a chess variant so that I can capture and test variant ideas. - Seyson
 
@@ -116,4 +116,3 @@ players. - Xiaohong
 
 * As a user I want to edit the move distributions of particular piece types.
 
-7 . As a user I want to save my variant definition so that I can access it later.
