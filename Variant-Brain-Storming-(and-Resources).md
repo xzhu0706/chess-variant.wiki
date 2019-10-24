@@ -21,3 +21,8 @@ Alice Chess
 * https://www.chessvariants.com/other.dir/alice.html
 * Uses two chess boards (or one 8x16 board ?)
 * Maybe too ambitious, but certainly would be one of the most interesting variants if we implemented it correctly
+
+# General links/resources:
+* https://www.chessvariants.com: no live multiplayer games, only "correspondence" (asynchronous) games and playing against yourself, but a lot of documentation and resources
+* http://www.pathguy.com/chess/ChessVar.html (only works for Internet Explorer and Safari)
+* https://www.greenchess.net/en/
