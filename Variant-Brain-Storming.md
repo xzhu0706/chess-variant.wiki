@@ -16,6 +16,8 @@
 [Chessparnado](https://github.com/DaniloNovakovic/Chesspernado)
 * Original game inspired by Chess, Tetris, and Plants vs Zombies
 
-[Alice Chess](https://en.wikipedia.org/wiki/Alice_Chess)
-* Uses two chess boards
-* Maybe too ambitious
+Alice Chess
+* https://en.wikipedia.org/wiki/Alice_Chess
+* https://www.chessvariants.com/other.dir/alice.html
+* Uses two chess boards (or one 8x16 board ?)
+* Maybe too ambitious, but certainly would be one of the most interesting variants if we implemented it correctly
