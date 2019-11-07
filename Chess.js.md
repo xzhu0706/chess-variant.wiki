@@ -7,6 +7,7 @@ The board consists of squares which are represented in the following way:
 (The squares in the first row from the top are between 0000 0000 and 0000 0111, the squares in the second row are between 0001 0000 and 0000 0111, ..., the squares in the last row are between 0111 000 and 0111 0111.)
 
 ![image](https://user-images.githubusercontent.com/43935729/68431678-ce7d9600-0180-11ea-9e76-22e0b168b2ef.png)
+
 ![image](https://user-images.githubusercontent.com/43935729/68431661-c58cc480-0180-11ea-931e-e58196836151.png)
 
 
