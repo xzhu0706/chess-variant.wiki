@@ -17,7 +17,7 @@ The ATTACKS array is a bit mask that specifies whether a piece in a given square
 
 ![image](https://user-images.githubusercontent.com/43935729/68431404-19e37480-0180-11ea-9f4a-a1003dee3fba.png)
 
-For example, the diagonals are 20 = 010100 because only the queen and the bishop can move diagonally. The values of 53 = 110101 includes pawn captures and king captures.
+For example, the diagonals are 20 = 010100 because only the queen and the bishop can move diagonally. Notice that along the diagonals the squares closest to the center have value 53 because it includes bishops, queens, pawns and kings, but not knights or rooks (110101)
 
 The bit position of each piece is given in the SHIFTS array:
 ![image](https://user-images.githubusercontent.com/43935729/68431433-2a93ea80-0180-11ea-8f82-ad5fa3dc0e55.png)
