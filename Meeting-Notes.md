@@ -85,3 +85,4 @@ Absent:
 * Timer
 * user features : profiles, leaderboards
 * add chat box to game page
+* investigate custom node modules
