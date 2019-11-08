@@ -75,3 +75,13 @@ Absent:
 * MVP Wireframes
 * Investigate Game synchronization
     - web sockets, socket.io
+
+## November 7th
+* Losing chess as first variant
+* Seyson & Daniel work on chess.js 
+* Sockets API vs. AppSync. What's the difference? 
+* Game of all knights? pass FEN of all knights
+* Variant summary pages
+* Timer
+* user features : profiles, leaderboards
+* add chat box to game page
