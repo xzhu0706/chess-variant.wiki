@@ -1,23 +1,32 @@
-Here's what I understand so far about chess.js (6 November 2019):
+# Information about Chess.js
 
+The chess.js library implements chess. We are implementing chess variants by modifying the code in the `chess.js` file, so we must understand it first. This is what this page is for.
+
+## The Chess Board
 The board consists of squares which are represented in the following way:
 
 ![image](https://user-images.githubusercontent.com/43935729/68338124-d3264980-00af-11ea-927c-a33f7d7a4082.png)
 
-(The squares in the first row from the top are between 0000 0000 and 0000 0111, the squares in the second row are between 0001 0000 and 0000 0111, ..., the squares in the last row are between 0111 000 and 0111 0111.)
+
+(The squares in the first row from the top are between `0000 0000` and `0000 0111`, the squares in the second row are between `0001 0000` and `0000 0111`, ..., the squares in the last row are between `0111 000` and `0111 0111`. In general, a square has the form `0rrr 0fff`, where `rrr` is the rank and `fff` is the file.)
+
+In some cases the algebraic notation (e.g., `'a8'`) is used, but the integer value is generally needed in the end (e.g., `0`), so the `SQUARES` array gives us the mapping.
+
+## Defining the Movement of Pieces
 
 ![image](https://user-images.githubusercontent.com/43935729/68431678-ce7d9600-0180-11ea-9e76-22e0b168b2ef.png)
 
 ![image](https://user-images.githubusercontent.com/43935729/68431661-c58cc480-0180-11ea-931e-e58196836151.png)
 
 
-The PAWN_OFFSETS and PIECE_OFFSETS arrays specify the offset when a piece moves from one square to another. For some reason, for the rook, queen and bishop we only consider unit movements (moving by one square at a time). For example, the offsets for the rook are -16,  1,  16, and -1.
-
-The ATTACKS array is a bit mask that specifies whether a piece in a given square can attack a piece located in the center of the array:
+`PAWN_OFFSETS` and `PIECE_OFFSETS` specify the difference between the squares when a piece moves from one square to another. Notice that for the rook, queen and bishop, we should only specify the "unit" movements (moving by one square at a time). For example, the offsets for the rook are `-16`,  `1`,  `16`, and `-1` (moving left/right/up/down by one square).
 
 ![image](https://user-images.githubusercontent.com/43935729/68431404-19e37480-0180-11ea-9f4a-a1003dee3fba.png)
 
-For example, the diagonals are 20 = 010100 because only the queen and the bishop can move diagonally. Notice that along the diagonals the squares closest to the center have value 53 because it includes bishops, queens, pawns and kings, but not knights or rooks (110101)
+`ATTACKS` is a bit mask that controls whether each type of piece at a certain distance from the center can attack the center. Each array value is based on a 6-bit string in which each bit corresponds to a particular type of piece as specified in `SHIFTS`: 
 
-The bit position of each piece is given in the SHIFTS array:
 ![image](https://user-images.githubusercontent.com/43935729/68431433-2a93ea80-0180-11ea-8f82-ad5fa3dc0e55.png)
+
+For example, the value of `20` = `010100` is stored in most of the indexes along the diagonals because only the queen and the bishop can attack diagonally. The exception is that the pawn and the king can attack diagonally by one square, which is why the values on each diagonal closest to the center are `53` = `110101`. The pawn cannot attack by moving forward so the value right above or right below the center is `56` = `111000` (the king, queen and rook), as opposed to `57` = `111001`.
+
+## 
