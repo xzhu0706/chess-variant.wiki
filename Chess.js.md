@@ -41,7 +41,7 @@ The `board` will be an array of 128 squares, which will be objects of a given `t
 
 ![en passant](https://i.imgur.com/l6QfZ1r.png)
 
-This allows us to detect whether the white pawn in the above above can make a capture (it can). If a pawn has not moved 2 squares then `ep_square` is always `EMPTY` (`-1`).
+This allows us to detect whether the white pawn in the above picture can make a capture (it can). If a pawn has not moved 2 squares then `ep_square` is always `EMPTY` (`-1`).
 
 `half_moves` is the number of half moves since the last capture or pawn advance. A half move is just a single move played. A full move in chess is two moves. If White plays d4 and then Black has d5 (leading to the position `1. d4 d5`), that counts as one full move (two half moves). 
 
@@ -64,3 +64,21 @@ The `kings` array keeps track of whether a king exists on the board (see [Global
 
 Finally `update_setup(generate_fen())` is called.
 
+Note: There is also a `remove()` function that basically does the opposite of `put()`.
+
+## Generating FEN from the board position
+
+![generate fen function](https://i.imgur.com/jxB2fZl.png)
+
+Each time `put()` (or `remove()`) is called, `update_setup(generate_fen())` is called.
+`generate_fen()` returns the FEN string based on the current `board`. If you have `generate_fen()` print its output to the console, you will get something like this when you load the page:
+
+![generate fen function's console output](https://i.imgur.com/xpuxyUp.png)
+
+This is because when the initial position (specified by a FEN string) is loaded, `put()` is called to place each piece on the board that is encoded in the FEN string. Each move that is played from the starting position will then display an additional message in the console.
+
+![update setup function](https://i.imgur.com/jFooqDJ.png)
+
+`update_setup` takes a FEN string and ...
+
+## 
