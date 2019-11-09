@@ -30,6 +30,10 @@ Additions from 9 November 2019:
 + Rifle chess (http://www.pion.ch/echecs/variante.php?rubrique=regles#regles&hauteur_ecran=1056&largeur_ecran=1855)
 + Grid chess (https://en.wikipedia.org/wiki/Grid_chess)
 
+Extinction chess only involves changing the conditions for winning, so it seems doable.
+
+Antichess also seems doable: disable check and checkmate, add the winning condition whereby you win if you lose all your pieces, and force each player to only make capturing moves of at least one capturing move is available.
+
 In rifle chess, there are two ways to capture a piece: the normal way (where the capturing piece moves to the captured piece's square) or the "rifle" way (the capturing piece does not move to the captured piece's square). There are two versions: one in which captures are not compulsory and one in which they are. Making captures compulsory mitigates the dominance of having a dominant queen (for example) in the center of the board: if the queen must capture a piece if one is available to be captured (as in losing chess), then it it is effectively paralyzed.
 
 # General links/resources:
