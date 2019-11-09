@@ -25,8 +25,8 @@ Alice Chess
 <hr/>
 Additions from 9 November 2019:
 
-+ Extinction chess https://en.wikipedia.org/wiki/Extinction_chess
-+ Antichess/Losing chess
++ Extinction chess (tagline: **win by capturing every piece of the same type**) https://en.wikipedia.org/wiki/Extinction_chess
++ Antichess/Losing chess (tagline: **win by losing all your pieces**)
 + Rifle chess (http://www.pion.ch/echecs/variante.php?rubrique=regles#regles&hauteur_ecran=1056&largeur_ecran=1855)
 + Grid chess (https://en.wikipedia.org/wiki/Grid_chess)
 
