@@ -22,6 +22,16 @@ Alice Chess
 * Uses two chess boards (or one 8x16 board ?)
 * Maybe too ambitious, but certainly would be one of the most interesting variants if we implemented it correctly
 
+<hr/>
+Additions from 9 November 2019:
+
++ Extinction chess https://en.wikipedia.org/wiki/Extinction_chess
++ Antichess/Losing chess
++ Rifle chess (http://www.pion.ch/echecs/variante.php?rubrique=regles#regles&hauteur_ecran=1056&largeur_ecran=1855)
++ Grid chess (https://en.wikipedia.org/wiki/Grid_chess)
+
+In rifle chess, there are two ways to capture a piece: the normal way (where the capturing piece moves to the captured piece's square) or the "rifle" way (the capturing piece does not move to the captured piece's square). There are two versions: one in which captures are not compulsory and one in which they are. Making captures compulsory mitigates the dominance of having a dominant queen (for example) in the center of the board: if the queen must capture a piece if one is available to be captured (as in losing chess), then it it is effectively paralyzed.
+
 # General links/resources:
 * https://www.chessvariants.com: no live multiplayer games, only "correspondence" (asynchronous) games and playing against yourself, but a lot of documentation and resources
 * http://www.pathguy.com/chess/ChessVar.html (only works for Internet Explorer and Safari)
