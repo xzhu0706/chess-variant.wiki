@@ -5,8 +5,7 @@ The chess.js library implements chess. We are implementing chess variants by mod
 ## The Chess Board
 The board consists of squares which are represented in the following way:
 
-![image](https://user-images.githubusercontent.com/43935729/68338124-d3264980-00af-11ea-927c-a33f7d7a4082.png)
-
+![squares](https://user-images.githubusercontent.com/43935729/68338124-d3264980-00af-11ea-927c-a33f7d7a4082.png)
 
 (The squares in the first row from the top are between `0000 0000` and `0000 0111`, the squares in the second row are between `0001 0000` and `0000 0111`, ..., the squares in the last row are between `0111 000` and `0111 0111`. In general, a square has the form `0rrr 0fff`, where `rrr` is the rank and `fff` is the file.)
 
@@ -14,19 +13,54 @@ In some cases the algebraic notation (e.g., `'a8'`) is used, but the integer val
 
 ## Defining the Movement of Pieces
 
-![image](https://user-images.githubusercontent.com/43935729/68431678-ce7d9600-0180-11ea-9e76-22e0b168b2ef.png)
+![pawn offsets](https://user-images.githubusercontent.com/43935729/68431678-ce7d9600-0180-11ea-9e76-22e0b168b2ef.png)
 
-![image](https://user-images.githubusercontent.com/43935729/68431661-c58cc480-0180-11ea-931e-e58196836151.png)
+![piece offsets](https://user-images.githubusercontent.com/43935729/68431661-c58cc480-0180-11ea-931e-e58196836151.png)
 
 
 `PAWN_OFFSETS` and `PIECE_OFFSETS` specify the difference between the squares when a piece moves from one square to another. Notice that for the rook, queen and bishop, we should only specify the "unit" movements (moving by one square at a time). For example, the offsets for the rook are `-16`,  `1`,  `16`, and `-1` (moving left/right/up/down by one square).
 
-![image](https://user-images.githubusercontent.com/43935729/68431404-19e37480-0180-11ea-9f4a-a1003dee3fba.png)
+![attacks](https://user-images.githubusercontent.com/43935729/68431404-19e37480-0180-11ea-9f4a-a1003dee3fba.png)
 
 `ATTACKS` is a bit mask that controls whether each type of piece at a certain distance from the center can attack the center. Each array value is based on a 6-bit string in which each bit corresponds to a particular type of piece as specified in `SHIFTS`: 
 
-![image](https://user-images.githubusercontent.com/43935729/68431433-2a93ea80-0180-11ea-8f82-ad5fa3dc0e55.png)
+![shifts](https://user-images.githubusercontent.com/43935729/68431433-2a93ea80-0180-11ea-8f82-ad5fa3dc0e55.png)
 
-For example, the value of `20` = `010100` is stored in most of the indexes along the diagonals because only the queen and the bishop can attack diagonally. The exception is that the pawn and the king can attack diagonally by one square, which is why the values on each diagonal closest to the center are `53` = `110101`. The pawn cannot attack by moving forward so the value right above or right below the center is `56` = `111000` (the king, queen and rook), as opposed to `57` = `111001`.
+For example, the value of `20` = `010100` is stored in most indexes along the diagonals because only the queen and the bishop can attack diagonally. The exception is that the pawn and the king can attack diagonally by one square, which is why the values on each diagonal closest to the center are `53` = `110101`. The pawn cannot attack by moving forward so the value right above or right below the center is `56` = `111000` (the king, queen and rook), as opposed to `57` = `111001`.
 
-## 
+![rays](https://i.imgur.com/yEPLlf8.png)
+
+`RAYS` stores the offsets to apply to the 128-square board to move a piece in a particular direction.
+
+## Global Variables
+
+![global variables](https://i.imgur.com/BG5EamT.png)
+
+The `board` will be an array of 128 squares, which will be objects of a given `type` and `color`. 
+`ep_square` is the en passant target square: whenever a pawn has just moved 2 squares, this is the square right behind its current position (circled in the image below). 
+
+![en passant](https://i.imgur.com/l6QfZ1r.png)
+
+This allows us to detect whether the white pawn in the above above can make a capture (it can). If a pawn has not moved 2 squares then `ep_square` is always `EMPTY` (`-1`).
+
+`half_moves` is the number of half moves since the last capture or pawn advance. A half move is just a single move played. A full move in chess is two moves. If White plays d4 and then Black has d5 (leading to the position `1. d4 d5`), that counts as one full move (two half moves). 
+
+`move_number` is the number of full moves.
+
+## Loading FEN Strings
+![load function](https://i.imgur.com/Gac7aiN.png)
+
+`load()` loads a position by parsing the given FEN string and putting pieces on the board by calling `put()` on each piece:
+
+![load calls put](https://i.imgur.com/5Xqulw2.png)
+
+## Putting Pieces on the Board
+
+![put function](https://i.imgur.com/jf82mJu.png)
+
+`put()` takes a `piece` (which is an object that has a `type` and a `color`; e.g., a white rook is represented as `{ type: r, color: w }`) and places it in the `board` at the index given by `SQUARES[square]` (e.g., `SQUARES["a8"]` = `0`).
+
+The `kings` array keeps track of whether a king exists on the board (see [Global Variables](#global-variables)) and is used here to prevent the user from inputting a position with more than one king.
+
+Finally `update_setup(generate_fen())` is called.
+
