@@ -64,7 +64,7 @@ The `kings` array keeps track of whether a king exists on the board (see [Global
 
 Finally `update_setup(generate_fen())` is called.
 
-Note: There is also a `remove()` function that basically does the opposite of `put()`.
+Note: There is also a `remove()` function in the chess.js API that basically does the opposite of `put()`, in case we want to grant the user who is setting up the board the ability to remove a piece.
 
 ## Generating FEN from the board position
 
@@ -75,10 +75,30 @@ Each time `put()` (or `remove()`) is called, `update_setup(generate_fen())` is c
 
 ![generate fen function's console output](https://i.imgur.com/xpuxyUp.png)
 
-This is because when the initial position (specified by a FEN string) is loaded, `put()` is called to place each piece on the board that is encoded in the FEN string. Each move that is played from the starting position will then display an additional message in the console.
+This is because when the initial position (specified by a FEN string) is loaded, `put()` is called in order to place each piece on the board that appears in the FEN string. 
 
 ![update setup function](https://i.imgur.com/jFooqDJ.png)
 
 `update_setup` takes a FEN string and ...
 
-## 
+## Generating moves
+
+![build move function](https://i.imgur.com/ruexlrR.png)
+
+`build_move()` returns a move object
+
+Example move object (white pawn moves from 99 to 83, i.e., from d2 to d3):
+
+![example move](https://i.imgur.com/CSaZu4y.png)
+
+![generate moves function 1](https://i.imgur.com/i3IWBmw.png)
+
+`generate_moves()` returns a list of move objects. It returns a list of all available moves, either in general or for one particular square.
+
+![generate moves function 2](https://i.imgur.com/wPDIiH0.png)
+
+![generate moves function 3](https://i.imgur.com/0h5Oe1j.png)
+
+![generate moves function 4](https://i.imgur.com/xNMrYo4.png)
+
+![generate moves function 5](https://i.imgur.com/VBw9itv.png)
