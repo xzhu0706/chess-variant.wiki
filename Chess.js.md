@@ -91,9 +91,13 @@ Example move object (white pawn moves from 99 to 83, i.e., from d2 to d3):
 
 ![example move](https://i.imgur.com/CSaZu4y.png)
 
-![generate moves function 0](https://i.imgur.com/hKoa70z.png)
+![generate moves function 1](https://i.imgur.com/i3IWBmw.png)
 
-`generate_moves()` returns a list of move objects. It returns a list of all available moves, either in general or for one particular square. The internal function `add_move` adds a move to the list of available moves. The special case is that if a pawn is moving to rank 1 or to rank 8, then we add multiple moves, each one corresponding to one of the possible promoting moves.
+`generate_moves()` returns a list of move objects. It returns a list of all available moves, either in general or for one particular square.
+
+The internal function `add_move` adds a move to the list of available moves. The special case is that if a pawn is moving to rank 1 or to rank 8, then we add multiple moves, each one corresponding to one of the possible promoting moves.
+
+Initially, `first_sq` is initialized to the top-left square `SQUARES.a8` and `last_sq` is initialized to the bottom-right square `SQUARES.h1`, and `single_square` is set to false. But if we are generating moves for a single square (i.e., `square` is given in the options), then we set `first_sq` and `last_sq` to the given square (`options.square`), and `single_square` is set to true.
 
 If we make `generate_moves()` print its `options` argument to console, load the page and only click the `f1` square, the following is output:
 
@@ -102,11 +106,21 @@ If we make `generate_moves()` print its `options` argument to console, load the 
 
 So for some reason, `generate_moves()` is called 6 times, 1 time to generate moves for the `f1` square and 5 more times not to generate moves for any particular square. We will see why later.
 
-![generate moves function 1](https://i.imgur.com/i3IWBmw.png)
-
 ![generate moves function 2](https://i.imgur.com/wPDIiH0.png)
 
-![generate moves function 3](https://i.imgur.com/0h5Oe1j.png)
+In the for loop we iterate from `first_sq` to `last_sq`. Because the board is represented in 0x88 format, half the squares are invalid (we can verify a square by ANDing it with `0x88`), so we make sure to skip any invalid squares.
+
+For each square on the board between `first_sq` and `last_sq`, we obtain the `piece` on the square and operate on that piece. If there is no piece (`piece == null`) or if the piece doesn't belong to the current player, then we `continue`.
+
+![generate moves function 3](https://i.imgur.com/xLFeqsC.png)
+
+First we generate the pawn moves. If the piece is a pawn, then we add a single-square forward (non-capturing) move only if the destination square (`var square = i + PAWN_OFFSETS[us][0]`)  is empty (`board[square] == null`). We add a double-square forward (non-capturing) move only if the pawn is on the second rank of the current player's side (`second_rank[us] === rank(i)`) and the destination square is empty.
+
+Next we generate pawn diagonal capturing moves. There are two cases in which we add a move: when the destination square (`square`) contains an opponent piece, and when the destination square is empty but is equal to `ep_square` (the en passant target square, which indicates that a capture can be made on that square).
+
+Next, we add valid moves by the non-pawn pieces, for which offsets are stored in `PIECE_OFFSETS`. Of course, we iterate only through the offsets of our particular piece given by `piece.type`.
+
+
 
 ![generate moves function 4](https://i.imgur.com/xNMrYo4.png)
 
