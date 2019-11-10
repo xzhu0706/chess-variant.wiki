@@ -112,16 +112,20 @@ In the for loop we iterate from `first_sq` to `last_sq`. Because the board is re
 
 For each square on the board between `first_sq` and `last_sq`, we obtain the `piece` on the square and operate on that piece. If there is no piece (`piece == null`) or if the piece doesn't belong to the current player, then we `continue`.
 
-![generate moves function 3](https://i.imgur.com/xLFeqsC.png)
+![generate moves function 3](https://i.imgur.com/oH4wXub.png)
 
 First we generate the pawn moves. If the piece is a pawn, then we add a single-square forward (non-capturing) move only if the destination square (`var square = i + PAWN_OFFSETS[us][0]`)  is empty (`board[square] == null`). We add a double-square forward (non-capturing) move only if the pawn is on the second rank of the current player's side (`second_rank[us] === rank(i)`) and the destination square is empty.
 
 Next we generate pawn diagonal capturing moves. There are two cases in which we add a move: when the destination square (`square`) contains an opponent piece, and when the destination square is empty but is equal to `ep_square` (the en passant target square, which indicates that a capture can be made on that square).
 
-Next, we add valid moves by the non-pawn pieces, for which offsets are stored in `PIECE_OFFSETS`. Of course, we iterate only through the offsets of our particular piece given by `piece.type`.
+![generate moves function 4](https://i.imgur.com/ixqiF0M.png)
 
+Next, we add valid moves by the non-pawn pieces, whose 'offsets' are stored in `PIECE_OFFSETS`. Of course, we iterate only through the offsets of the current piece, given by `piece.type`. For each of the offsets (e.g., `-1`, `1`, `-16`, `16` for the rook), we add all the valid moves that correspond to the offset. This could be multiple moves if we're dealing with the rook, bishop or queen. This is why we have a while loop with an always true condition; we break whenever we fall off the edge of the board (when `square & 0x88` becomes true). Notice that at the end of the first iteration, control will just break out of the loop if we're dealing with a knight or a king; we only use the offset once for those pieces.
 
+The first thing we do in the loop is we compute the destination square, `square += offset`. If this square is valid (`square & 0x88` is true), then we continue. If the destination square is empty then we simply consider the move to that square a valid move.  If it is not empty and contains an enemy piece, then we add the move and recognize it as a capture (using `BITS.CAPTURE` as the `flags` argument), and then break, because we no longer need to consider 'further' moves. If we don't break, then we would be allowing the rook (for example) to jump over a piece.
 
-![generate moves function 4](https://i.imgur.com/xNMrYo4.png)
+![generate moves function 5](https://i.imgur.com/xNMrYo4.png)
 
-![generate moves function 5](https://i.imgur.com/VBw9itv.png)
+Next we deal with castling. 
+
+![generate moves function 6](https://i.imgur.com/VBw9itv.png)
