@@ -91,9 +91,18 @@ Example move object (white pawn moves from 99 to 83, i.e., from d2 to d3):
 
 ![example move](https://i.imgur.com/CSaZu4y.png)
 
-![generate moves function 1](https://i.imgur.com/i3IWBmw.png)
+![generate moves function 0](https://i.imgur.com/hKoa70z.png)
 
-`generate_moves()` returns a list of move objects. It returns a list of all available moves, either in general or for one particular square.
+`generate_moves()` returns a list of move objects. It returns a list of all available moves, either in general or for one particular square. The internal function `add_move` adds a move to the list of available moves. The special case is that if a pawn is moving to rank 1 or to rank 8, then we add multiple moves, each one corresponding to one of the possible promoting moves.
+
+If we make `generate_moves()` print its `options` argument to console, load the page and only click the `f1` square, the following is output:
+
+![generate moves console output 1](https://i.imgur.com/yMkZTMx.png)
+![generate moves console output 2](https://i.imgur.com/YxTzJpU.png)
+
+So for some reason, `generate_moves()` is called 6 times, 1 time to generate moves for the `f1` square and 5 more times not to generate moves for any particular square. We will see why later.
+
+![generate moves function 1](https://i.imgur.com/i3IWBmw.png)
 
 ![generate moves function 2](https://i.imgur.com/wPDIiH0.png)
 
