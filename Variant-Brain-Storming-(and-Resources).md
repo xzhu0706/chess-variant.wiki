@@ -36,6 +36,13 @@ Antichess also seems doable: disable check and checkmate, add the winning condit
 
 In rifle chess, there are two ways to capture a piece: the normal way (where the capturing piece moves to the captured piece's square) or the "rifle" way (the capturing piece does not move to the captured piece's square). There are two versions: one in which captures are not compulsory and one in which they are. Making captures compulsory mitigates the dominance of having a dominant queen (for example) in the center of the board: if the queen must capture a piece if one is available to be captured (as in losing chess), then it it is effectively paralyzed.
 
+Additions from 10 November 2019:
+
+
+Variants with rules that can be easily transferred to other variants:
++ Pocket knight chess: each player has a single knight that he/she can add to any empty square on the board once (instead of making a move).
++ Progressive chess: each player makes one more move than the number of moves the other player recently made (White makes 1 move, then Black makes 2 moves, then White makes 3 moves, etc.); if you check the king on any move, you give up your turn (and if your king is in check, your first move must stop the check).
+
 # General links/resources:
 * https://www.chessvariants.com: no live multiplayer games, only "correspondence" (asynchronous) games and playing against yourself, but a lot of documentation and resources
 * http://www.pathguy.com/chess/ChessVar.html (only works for Internet Explorer and Safari)
