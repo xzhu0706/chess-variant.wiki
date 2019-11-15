@@ -86,3 +86,11 @@ Absent:
 * user features : profiles, leaderboards
 * add chat box to game page
 * investigate custom node modules
+
+## November 14th
+Discussed:
+* Isolating antichess code to make room for other variants
+* Updating lobby backend
+* Storing game info in DB
+* Approaches to storing move history
+* Research on lichess implementation
