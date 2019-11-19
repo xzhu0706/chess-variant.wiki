@@ -2,9 +2,9 @@
 
 ## Some Other chess variant projects to draw inspiration from:
 
-[Real Time Chess](https://github.com/PetterS/realtimechess)
+[Real Time Chess](https://github.com/PetterS/realtimechess): not turn-based, but real time
 
-[Hexagonal Chess](https://github.com/Red-mar/CrossChess)
+[Hexagonal Chess](https://github.com/Red-mar/CrossChess): not rectangular, but hexagonal
 
 ["Nuclear" Chess](https://github.com/karlb/nuclearchess)
 * Full Blast: When a capture is made, both pieces and all pieces on adjacent squares are removed from play.
@@ -41,9 +41,9 @@ Additions from 10 November 2019:
 
 Variants with rules that can be easily transferred to other variants:
 + Pocket knight chess: each player has a single knight that he/she can add to any empty square on the board once (instead of making a move).
-+ Progressive chess: each player makes one more move than the number of moves the other player recently made (White makes 1 move, then Black makes 2 moves, then White makes 3 moves, etc.); if you check the king on any move, you give up your turn (and if your king is in check, your first move must stop the check).
-+ Another idea is to implement unorthodox chess pieces (aka "fairy" pieces). One example of such a piece is a pawn that moves diagonally and captures forwardly (as opposed to moving forwardly and capturing diagonally). "Berolina" chess is just like standard chess but all the pawns are like that. Any variant could then be created by putting some subset of these pieces on the board.
-+ 
++ Progressive chess: each player makes one more move than the the other player recently made (White makes 1 move, then Black makes 2 moves, then White makes 3 moves, etc.); if you check the king on any move, you give up your turn (and if your king is in check, your first move must stop the check).
++ Another idea is to implement unorthodox chess pieces (aka "fairy" pieces). One example of such a piece is a pawn that moves diagonally and captures forwardly (as opposed to moving forwardly and capturing diagonally). "Berolina" chess is just like standard chess but all the pawns are like that. Any variant could then be created by putting any number/combination of these unorthodox pieces on the board.
++ Extinction chess: this only requires the addition a winning rule (that's unlikely to clash with any other variant rule)
 
 # General links/resources:
 * https://www.chessvariants.com: no live multiplayer games, only "correspondence" (asynchronous) games and playing against yourself, but a lot of documentation and resources
