@@ -94,3 +94,20 @@ Discussed:
 * Storing game info in DB
 * Approaches to storing move history
 * Research on lichess implementation
+
+## November 21st
+Todo: 
+ * board setup customization - Seyson
+ * user table + board replays
+       - store game result in Database
+ * leaderboards, ratings, & clock
+ * refactoring + unit tests
+ * e2e tests
+   - multiplayer test
+ * developer docs (wiki)
+
+issues: 
+Fixing up gameData
+clock 
+rating system
+e2e testing setup
