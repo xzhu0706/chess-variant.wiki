@@ -107,7 +107,11 @@ Todo:
  * developer docs (wiki)
 
 issues: 
+
 Fixing up gameData
+
 clock 
+
 rating system
+
 e2e testing setup
