@@ -96,6 +96,7 @@ Discussed:
 * Research on lichess implementation
 
 ## November 21st
+
 Todo: 
  * board setup customization - Seyson
  * user table + board replays
@@ -106,12 +107,10 @@ Todo:
    - multiplayer test
  * developer docs (wiki)
 
-issues: 
+new issues: 
 
-Fixing up gameData
+* Fixing up gameData #84
 
-clock 
+* clock #83
 
-rating system
-
-e2e testing setup
+* rating system #85
