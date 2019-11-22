@@ -126,7 +126,7 @@ The first thing we do in the loop is we compute the destination square, `square 
 
 ![generate moves function 5](https://i.imgur.com/xNMrYo4.png)
 
-Next we deal with castling. This involves checking whether the king or the interceding squares between the king and the rook involved in the castling are under attack. If they are not and the current player has not yet castled (`castling[us] & BITS.KSIDE_CASTLE` or `castling[us] & BITS.QSIDE_CASTLE`), then the move is legal.
+Next we deal with castling. This involves checking whether the king or the interceding squares between the king and the rook involved in the castling are under attack. If they are not and the current player has not yet castled (`castling[us] & BITS.KSIDE_CASTLE` or `castling[us] & BITS.QSIDE_CASTLE`), then the move is legal and therefore added to the list of moves that will be returned.
 
 ![generate moves function 6](https://i.imgur.com/VBw9itv.png)
 
