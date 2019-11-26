@@ -14,3 +14,4 @@
 ### [Week 3](https://docs.google.com/presentation/d/1ZsMx8WWC1linRihLIKdJFsQwo0S4SFF_cUne43lYw6M/edit?usp=sharing)
 ### [Week 4](https://docs.google.com/presentation/d/1ebcBnIL52rPLCAWXsCUDlTOQECyEj_Vjv_qMN5OdWeQ/edit?usp=sharing)
 ### [Week 5](https://docs.google.com/presentation/d/1JOzJ-Kj4TAqDCuZYIYt7M6WrHd86LtwdGAZcjC5gmog/edit?usp=sharing)
+### [Week 6](https://docs.google.com/presentation/d/1f05WDNMdOo2Rus2-fiR9FIYVgL4Io1YtlA17VW9RFiU/edit?usp=sharing)
