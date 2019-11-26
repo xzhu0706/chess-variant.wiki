@@ -2,7 +2,7 @@
 
 The chess.js library implements chess. We are implementing chess variants by modifying the code in the `chess.js` file, so we must understand it first. This is what this page is for.
 
-NOTE: we put the modified `chess.js` in our repo because we wanted all our source code to be in the same repo. The postinstall script copies `chess.js` to the `node_modules/chess.js/` directory after install using the `cp` command. You may need to copy it manually if the script doesn't work (first try `npm run postinstall`).
+NOTE: we put the modified `chess.js` in our repo because we wanted all our source code to be in the same repo. The postinstall script in `package.json` copies `chess.js` to the `node_modules/chess.js/` directory after install using the `cp` command. You may need to copy it manually if the script doesn't work (first try `npm run postinstall`).
 
 ## The Chess Board
 The board consists of squares which are represented in the following way:
