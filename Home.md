@@ -9,7 +9,7 @@
 
 1. The project's vision was first documented in the [Business Model Canvas](Business-Model-Canvas), which describes components of our business model, such as what makes the product attractive to users.
 
-1. [Personas](Personas) and [user stories](User-Stories).
+1. [Personas](Personas), [wireframes](WireFrame) and [user stories](User-Stories).
 
 1. [Variant Brain-Storming](Variant-Brain-Storming-and-Resources) describes our ideas about what variants to implement early on and resources on chess variants.
 
