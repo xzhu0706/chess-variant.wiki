@@ -19,7 +19,7 @@
 
 1. [Game Logic and Interface Design](Game-Logic-and-Interface-design) was a general overview of how variant implementation would work: what rules one would have to modify/create (in `chess.js`) in order to implement a variant in general.
 
-1. [Chess.js](Chess.js) and [Chessboard.jsx](Chessboard.jsx) explain the implementations of `chess.js` and `chessboard.jsx`. 
+1. [Chess.js](Chess.js) and [Chessboard.jsx](Chessboard.jsx) were written to explain the implementations of `chess.js` and `chessboard.jsx`, since we were planning to modify them. 
 
 1. [How the user or developer can create custom pieces](How-the-user-or-developer-can-create-custom-pieces-and-variants-using-chess.js-and-chessboard.jsx) is a tutorial on how the two chess libraries can be modified by others for variants of chess.
 
