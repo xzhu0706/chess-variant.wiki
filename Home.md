@@ -21,7 +21,7 @@
 
 1. [Chess.js](Chess.js) and [Chessboard.jsx](Chessboard.jsx) were written to explain the implementations of `chess.js` and `chessboard.jsx`, since we were planning to modify them. 
 
-1. [How the user or developer can create custom pieces](How-the-user-or-developer-can-create-custom-pieces-and-variants-using-chess.js-and-chessboard.jsx) is a tutorial on how the two chess libraries can be modified by others for variants of chess.
+1. [How the user or developer can create custom pieces](How-the-user-or-developer-can-create-custom-pieces-and-variants-using-chess.js-and-chessboard.jsx) is a tutorial on how the two chess libraries can be modified by others for variants of chess. We wrote this after creating a few variants ourselves.
 
 1. [How to replay moves](How-to-replay-moves) describes initial steps on how to implement move replaying using the `chess.js` API.
 
