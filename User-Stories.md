@@ -90,7 +90,7 @@ players.
 
 1. As a user I want to download the history of moves to my computer after the game ends so that I can analyze the game after.
 
-1 . As a user I want to save my variant definition so that I can access it later.
+1. As a user I want to save my variant definition so that I can access it later.
 
 ## MVP User Stories
 
