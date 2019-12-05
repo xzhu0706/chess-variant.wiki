@@ -5,10 +5,30 @@
 * Product Owner: Daniel Vignoles
 * Developers: Cody Chen, Seyson Chen, Daouda Gueye
 
-## Status Meetings
+## Project Documentation Roadmap
+
+1. The project's vision was first documented in the [Business Model Canvas](Business-Model-Canvas), which describes components of our business model, such as what makes the product attractive to users.
+
+1. [Personas](Personas) and [user stories](User-Stories).
+
+1. [Variant Brain-Storming](Variant-Brain-Storming-and-Resources) describes our ideas about what variants to implement early on and resources on chess variants.
+
+1. [Chessboard and Chess Report](Chessboard-and-Chess-Report) explained on a high level what the `chess.js` and `chessboard.jsx` libraries are in relation to our interests.
+
+1. Similarly, [Tech Stack](Tech-Stack) was written to justify what technology we were going to use.
+
+1. [Game Logic and Interface Design](Game-Logic-and-Interface-design) was a general overview of how variant implementation would work: what rules one would have to modify/create (in `chess.js`) in order to implement a variant in general.
+
+1. [Chess.js](Chess.js) and [Chessboard.jsx](Chessboard.jsx) explain the implementations of `chess.js` and `chessboard.jsx`. 
+
+1. [How the user or developer can create custom pieces](How-the-user-or-developer-can-create-custom-pieces-and-variants-using-chess.js-and-chessboard.jsx) is a tutorial on how the two chess libraries can be modified by others for variants of chess.
+
+1. [How to replay moves](How-to-replay-moves) describes initial steps on how to implement move replaying using the `chess.js` API.
+
+## Attendance of Our Weekly Meetings
 [Every Thursdays at 6:15 pm](https://docs.google.com/spreadsheets/d/1S65KOWYV5iqsTlOatNmXZWQ7MrhqqQRnVEz1p2ONz38/edit?usp=sharing)
 
-## Presentations
+## Our Weekly Presentations
 ### [Week 1](https://docs.google.com/presentation/d/1eol6dFf5XY98k307Bp7R5TuUcOwCZMIfqp0GSEIYN54/edit?usp=sharing)
 ### [Week 2](https://docs.google.com/presentation/d/1S3wpufOcA-4Foua9LJ7Vbzkv6KgOTCS7FSx4GbjfFcE/edit?usp=sharing)
 ### [Week 3](https://docs.google.com/presentation/d/1ZsMx8WWC1linRihLIKdJFsQwo0S4SFF_cUne43lYw6M/edit?usp=sharing)
