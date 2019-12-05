@@ -25,6 +25,8 @@
 
 1. [How to replay moves](How-to-replay-moves) describes initial steps on how to implement move replaying using the `chess.js` API.
 
+You can view the [issue tracker](../../issues) and [pull requests](../../pulls) to see the progression of our code. In general, we started implementing variants first, and added user interactive/ user friendly features (multiplayer gaming, user profiles, chatting, game customization) later.
+
 ## Attendance of Our Weekly Meetings
 [Every Thursdays at 6:15 pm](https://docs.google.com/spreadsheets/d/1S65KOWYV5iqsTlOatNmXZWQ7MrhqqQRnVEz1p2ONz38/edit?usp=sharing)
 
