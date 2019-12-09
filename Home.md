@@ -25,7 +25,22 @@
 
 1. [How to replay moves](How-to-replay-moves) describes initial steps on how to implement move replaying using the `chess.js` API.
 
-You can view the [issue tracker](../../issues) and [pull requests](../../pulls) to see the progression of our code. In general, we started implementing variants first, and added user interactive/ user friendly features (multiplayer gaming, user profiles, chatting, game customization) later.
+You can view the [issue tracker](../../issues) and [pull requests](../../pulls) to see the progression of our code. In general, we started implementing variants first, and added user interactive/ user friendly features (multiplayer gaming, user profiles, chatting, game customization) later. Here is a chronological list of the major features we implemented:
+
+1. antichess (`/variants/antichess`)
+1. ...
+1. grid chess (`/variants/grid`)
+1. ...
+1. extinction chess (`/variants/extinction`)
+1. ...
+1. multiplayer game page that shows all available games (`/`)
+1. ...
+1. user-submitted pieces and variants (`/create` page)
+
+<img src="https://i.imgur.com/BH1exSU.png" alt="create page" height="400">
+
+1. comment sections (in the user variant pages `/pages/<variantId>`)
+1.  ...
 
 ## Weekly Meeting Attendance
 [Every Thursdays at 6:15 pm](https://docs.google.com/spreadsheets/d/1S65KOWYV5iqsTlOatNmXZWQ7MrhqqQRnVEz1p2ONz38/edit?usp=sharing)
