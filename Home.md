@@ -7,7 +7,7 @@
 
 ## Project Documentation Roadmap
 
-1. The project's vision was first documented in the [Business Model Canvas](Business-Model-Canvas), which describes components of our business model, such as what makes the product attractive to users.
+1. The project's vision was first documented in the [Business Model Canvas](Business-Model-Canvas).
 
 1. [Personas](Personas), [wireframes](WireFrame) and [user stories](User-Stories).
 
@@ -17,9 +17,9 @@
 
 1. Similarly, [Tech Stack](Tech-Stack) was written to justify what technology we were going to use.
 
-1. [Game Logic and Interface Design](Game-Logic-and-Interface-design) was a general overview of how variant implementation would work: what rules one would have to modify/create (in `chess.js`) in order to implement a variant in general.
+1. [Game Logic and Interface Design](Game-Logic-and-Interface-design) was a general overview of how variant implementation would work using `chess.js`.
 
-1. [Chess.js](Chess.js) and [Chessboard.jsx](Chessboard.jsx) were written to explain the implementations of `chess.js` and `chessboard.jsx`, since we were planning to modify them. 
+1. [Chess.js](Chess.js) and [Chessboard.jsx](Chessboard.jsx) were written to explain the original implementations of `chess.js` and `chessboard.jsx`, since we were planning to modify them. 
 
 1. [How the user or developer can create custom pieces](How-the-user-or-developer-can-create-custom-pieces-and-variants-using-chess.js-and-chessboard.jsx) is a tutorial on how the two chess libraries can be modified by others for variants of chess. We wrote this after creating a few variants ourselves.
 
