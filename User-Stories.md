@@ -1,22 +1,22 @@
 As a \<role\> I want to \<task enabled by feature\> so that \<value to user with role\>.  
 
-1. As an admin I want to ban users so that I can remove malicious users from the website.  [#98](../../issues/98) 
+1. As an admin I want to ban users so that I can remove malicious users from the website.  --> [#98](../../issues/98) 
 
-1. As a user I want to select the variant when creating a game so that I'm able to play any variant I like. [#75](../../issues/75) 
+1. As a user I want to select the variant when creating a game so that I'm able to play any variant I like. --> [#75](../../issues/75) 
 
 1. As a user I want to select the time limit when creating a game so that I'm able to limit how long I spend playing a game.  
 
 1. As a user I want to filter the website's variants by meaningful categories so that I can easily identify similar variants.  
-1. As a user I want to browse explanations of variants so that I can understand a variant before I play it.  
+1. As a user I want to browse explanations of variants so that I can understand a variant before I play it.  --> [#33](../../issues/33)
 
-1. As a user I want to chat in chess games so that I can communicate with an opponent.  
+1. As a user I want to chat in chess games so that I can communicate with an opponent. --> [#32](../../issues/32)
 
 1. As a user I want to message other users so that I can communicate with users outside of games.  
 
 1. As a user I want to add users to my friend list so that I can easily message them when I want.  
 
 1. As a user I want to view user-created variants so that I can find variants created by other 
-players.  
+players. --> [#94](../../issues/94)
 
 1. As a user I want to see a list of favorite variants on my page so that I can judge the variants I've played most.  
 
@@ -28,11 +28,11 @@ players.
 
 1. As a power user I want to provide written documentation for a variant so that I can describe how a variant is played.  
 
-1. As a power user I want to be able to embed chess boards in documentation so that I can create interactive documentation or tutorials.  
+1. As a power user I want to be able to embed chess boards in documentation so that I can create interactive documentation or tutorials. --> [#94](../../issues/94)
 
-1. As a user I want to be able to interact with the chess board so that I can analyze moves outside of games.  
+1. As a user I want to be able to interact with the chess board so that I can analyze moves outside of games.  [#31](../../issues/31)
 
-1. As a user I want to be able to view old games so that I can learn from past players  
+1. As a user I want to be able to view old games so that I can learn from past players. --> [#107](../../issues/107)
 
 1. As a user I want to search games by position so that I can understand how players played from a particular position.  
 
@@ -42,7 +42,7 @@ players.
 
 1. As a user I want to see each move that has been made so that I review my moves as I am playing.  
 
-1. As a user I want to create a profile so other users can see the variants that I play or enjoy playing.  
+1. As a user I want to create a profile so other users can see the variants that I play or enjoy playing. --> [#59](../../issues/59) and [#107](../../issues/107) 
 
 1. As an admin I want to update the website so that I can fix bugs or other issues.  
 
@@ -66,7 +66,7 @@ players.
 
 1. As a user, I want to be able to invite other members of the site to a game of chess so that I can test my skills against the best of the best.  
 
-1. As a user, I want to be able to watch live chess matches so I can learn new strategies and techniques.  
+1. As a user, I want to be able to watch live chess matches so I can learn new strategies and techniques. --> [#57](../../issues/57)
 
 1. As a user, I want to be able to play complete chess matches without any sort of interruptions (site freezing etc) so that my ranking can be a much fairer representation of my skills.
 
@@ -80,7 +80,7 @@ players.
 
 1. As a user, I would like to be able to follow other members of the site so that I can be notified Whenever they play so that I can watch their games and learn from them.
 
-1. As a user, I would like to be able to replay a complete game that I’ve played so that i can make a thorough analysis of it and learn from my mistakes.
+1. As a user, I would like to be able to replay a complete game that I’ve played so that i can make a thorough analysis of it and learn from my mistakes. --> [#54: replaying moves](../../issues/54)
 
 1. As a user, I would like to be able to play against the cpu at different levels of difficulty so that I can improve my skills.
 
