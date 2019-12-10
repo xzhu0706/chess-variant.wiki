@@ -94,16 +94,16 @@ players. --> [#94](../../issues/94)
 
 ## MVP User Stories
 
-1. As a user I want to create a lobby so that I can play the game.
+1. As a user I want to create a lobby so that I can play the game. 
 
 1. As a user I want to view a list of open games with metadata so that I can identify the current games. 
 
-1. As a user I want to see a visual representation of the game state so that I can make meaningful decisions.
+1. As a user I want to see a visual representation of the game state so that I can make meaningful decisions. 
 
-1. As a user I want to commit moves to the game state so that I can interact with the game. 
+1. As a user I want to commit moves to the game state so that I can interact with the game. --> [#30](../../issues/30)
 
-1. As a user I want to edit a chess variant so that I can capture and test variant ideas. 
+1. As a user I want to edit a chess variant so that I can capture and test variant ideas. --> [#94](../../issues/94)
+ 
+1. As a user I want to edit the distribution and # of chess pieces. --> [#94](../../issues/94)
 
-1. As a user I want to edit the distribution and # of chess pieces.
-
-1. As a user I want to edit the move distributions of particular piece types.
+1. As a user I want to edit the move distributions of particular piece types. --> [#94](../../issues/94), [#93](../../issues/93) and [#55](../../issues/55)
