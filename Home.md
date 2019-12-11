@@ -5,7 +5,7 @@
 * Product Owner: Daniel Vignoles
 * Developers: Cody Chen, Seyson Chen, Daouda Gueye
 
-## Project Documentation Roadmap
+## Project Roadmap
 
 1. The project's vision was first documented in the [Business Model Canvas](Business-Model-Canvas).
 
