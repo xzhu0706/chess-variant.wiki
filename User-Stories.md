@@ -46,7 +46,7 @@ players. --> [#94](../../issues/94)
 
 1. As an admin I want to update the website so that I can fix bugs or other issues.  
 
-1. As a user I want to report any problems or bugs so that they get resolved.  
+1. As a user I want to report any problems or bugs so that they get resolved.  --> [#98](../../chess-variant/issues/98) 
  
 1. As a user I want to request a rematch so I can play against the same opponent again.  
 
@@ -86,7 +86,7 @@ players. --> [#94](../../issues/94)
 
 1. As a power user I want to create compound pieces from 2 to 3 regular pieces so that I can use newly defined pieces in my variant.
 
-1. As an admin I want to see the complaints filed by users so that I can take appropriate actions to improve and maintain the site.
+1. As an admin I want to see the complaints filed by users so that I can take appropriate actions to improve and maintain the site.  --> [#98](../../issues/98)
 
 1. As a user I want to download the history of moves to my computer after the game ends so that I can analyze the game after.
 
