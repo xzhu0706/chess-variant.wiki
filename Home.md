@@ -43,6 +43,10 @@ Our future plans would include:
 + Allowing the user to mix variants together (e.g., antichess + grid chess)
 + Expanding customization so that the user can change various game aspects (e.g., winning conditions, the board size, the board shape)
 + Implementing our own chess customization library rather than relying on `chess.js`.
++ Match challenges
++ Ratings/rankings system
++ Messaging
++ Game clock
 
 ## Weekly Meeting Attendance
 [Every Thursdays at 6:15 pm](https://docs.google.com/spreadsheets/d/1S65KOWYV5iqsTlOatNmXZWQ7MrhqqQRnVEz1p2ONz38/edit?usp=sharing)
@@ -55,3 +59,4 @@ Our future plans would include:
 ### [Week 5](https://docs.google.com/presentation/d/1JOzJ-Kj4TAqDCuZYIYt7M6WrHd86LtwdGAZcjC5gmog/edit?usp=sharing)
 ### [Week 6](https://docs.google.com/presentation/d/1f05WDNMdOo2Rus2-fiR9FIYVgL4Io1YtlA17VW9RFiU/edit?usp=sharing)
 ### [Week 7](https://docs.google.com/presentation/d/1hV8_epV8yrVQJUwNh9j5ivJaunrm0xBuFwz6Q3g040M/edit?usp=sharing)
+### [Week 8](https://docs.google.com/presentation/d/1pBv5reAy0g4C907tkvboIFQhqgDq4P3T6l7RX0hnhrM)
