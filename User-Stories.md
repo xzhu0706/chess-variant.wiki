@@ -39,7 +39,7 @@ players. --> [#94](../../issues/94)
 
 1. As a power user I want to be able to select rules from an existing variant while customizing variants so that I can easily create a new variant from one or more base variants.  
 
-1. As a user I want to play variants derived from base chess because they are familiar.  
+1. As a user I want to play variants derived from standard chess so that I can explore variations of standard chess. -->  [#94](../../issues/94) 
 
 1. As a user I want to see each move that has been made so that I review my moves as I am playing.  
 
