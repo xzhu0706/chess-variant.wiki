@@ -7,6 +7,7 @@ As a \<role\> I want to \<task enabled by feature\> so that \<value to user with
 1. As a user I want to select the time limit when creating a game so that I'm able to limit how long I spend playing a game.  
 
 1. As a user I want to filter the website's variants by meaningful categories so that I can easily identify similar variants.  
+
 1. As a user I want to browse explanations of variants so that I can understand a variant before I play it.  --> [#33](../../issues/33)
 
 1. As a user I want to chat in chess games so that I can communicate with an opponent. --> [#32](../../issues/32)
@@ -74,7 +75,7 @@ players. --> [#94](../../issues/94)
 
 1. As a user, I would like a forum where people could discuss anything related to chess.
 
-1. As an administrator, I would like to be able to detect users who employ abusive language and remove them from the site.
+1. As an administrator, I would like to be able to detect users who employ abusive language and remove them from the site. [#98: admin dashboard](../../issues/98)
 
 1. As a user, I would like to be able to pause the game if my opponent agrees and then continue at a later time.
 
@@ -84,21 +85,21 @@ players. --> [#94](../../issues/94)
 
 1. As a user, I would like to be able to play against the cpu at different levels of difficulty so that I can improve my skills.
 
-1. As a power user I want to create compound pieces from 2 to 3 regular pieces so that I can use newly defined pieces in my variant.
+1. As a power user I want to create compound pieces from 2 to 3 regular pieces so that I can use newly defined pieces in my variant. --> [#94](../../issues/94)
 
 1. As an admin I want to see the complaints filed by users so that I can take appropriate actions to improve and maintain the site.  --> [#98](../../issues/98)
 
 1. As a user I want to download the history of moves to my computer after the game ends so that I can analyze the game after.
 
-1. As a user I want to save my variant definition so that I can access it later.
+1. As a user I want to save my variant definition so that I can access it later. --> [#94](../../issues/94)
 
 ## MVP User Stories
 
-1. As a user I want to create a lobby so that I can play the game. 
+1. As a user I want to create a lobby so that I can play the game. [#3](../../issues/3)
 
-1. As a user I want to view a list of open games with metadata so that I can identify the current games. 
+1. As a user I want to view a list of open games with metadata so that I can identify the current games. [#4](../../issues/4)
 
-1. As a user I want to see a visual representation of the game state so that I can make meaningful decisions. 
+1. As a user I want to see a visual representation of the game state so that I can make meaningful decisions. [#9](../../issues/9)
 
 1. As a user I want to commit moves to the game state so that I can interact with the game. --> [#30](../../issues/30)
 
