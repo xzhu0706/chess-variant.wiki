@@ -64,10 +64,12 @@ In `chess.js`, these are the only things that need to be changed for the new pie
   ];
 ```
 
-
-The downside with this approach is that there are only 26 piece possibilities since we are using FEN strings.
-
-
 ***
 
 ## `chessboard.jsx`
+
+There is not much to change in `chessboard.jsx`, unless you are planning to modify the board (e.g., the board shape or the board size): just do a search for places in the code where there are constraints on the chess piece encodings (e.g., in the `validFen()` function in `src/Chessboard`, there is the expression `chunks[i].search(/[^kqrnbpKQRNBP1]/)`&mdash; just add extra letters into the string to represent your new pieces).
+
+The downside is that both `chess.js` and `chessboard.jsx` use FEN strings to encode the board position: FEN strings use letters to represent the pieces, meaning there are only 26 pieces possible.
+
+A new approach to encoding strings would have to be invented if we want more than 26 pieces. (or maybe non-letter symbols can just be used?)
